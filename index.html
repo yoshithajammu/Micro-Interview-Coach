@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Micro-Interview Coach</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Micro-Interview Coach</h1>
+      <p class="sub">Practice quick spoken answers. Live transcript, auto-score, voice feedback, history & export.</p>
+    </header>
+
+    <section id="question-card" class="card">
+      <div class="question-top">
+        <button id="new-q" title="New question">↻ New</button>
+        <div id="timer">00:00</div>
+      </div>
+      <h2 id="question">Loading question…</h2>
+      <p id="hint" class="hint"></p>
+      <div class="controls">
+        <button id="start" class="primary">Start</button>
+        <button id="stop" class="danger" disabled>Stop</button>
+        <button id="play-audio" disabled>▶ Play</button>
+        <button id="speak-feedback" disabled>🔊 Feedback</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h3>Live Transcript</h3>
+      <div id="transcript" class="transcript">—</div>
+      <div class="score-line">
+        <div id="score">Score: —</div>
+        <button id="re-score">Re-score</button>
+        <button id="export-json">Export JSON</button>
+        <button id="export-csv">Export CSV</button>
+      </div>
+      <canvas id="wave" width="700" height="80"></canvas>
+    </section>
+
+    <section class="card">
+      <h3>History</h3>
+      <ul id="history" class="history"> <li class="muted">No attempts yet.</li> </ul>
+    </section>
+
+    <footer class="card small">
+      <small>Built with Web Speech API, MediaRecorder, Web Audio & IndexedDB. #NxtWave #Placementprep2025</small>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
